@@ -6,7 +6,7 @@ Sou um desenvolvedor em formação, focado em aprender tecnologia na prática e 
 
 ## 🛠️ Tecnologias e Ferramentas
 
-Tenho trabalhado e me treinado nas seguintes tecnologias:
+Tenho me dedicado ao estudo das seguintes tecnologias:
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
